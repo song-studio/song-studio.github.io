@@ -3061,7 +3061,7 @@ function exportFavICS(){
   toast(`✅ ${cnt} ${lang==='en'?'matches exported':'场已导出'}`);
 }
 function shareSchedule(){
-  const mainUrl='https://song-studio.github.io/2026-FIFA-World-Cup/';
+  const mainUrl='https://xmoon.si/2026-FIFA-World-Cup/';
   const text=(lang==='en'?'🏆 2026 FIFA World Cup Schedule\n':'🏆 2026 FIFA 世界杯赛程查询\n')+mainUrl;
   copyText(text,lang==='en'?'✅ Link copied!':'✅ 链接已复制');
 }
@@ -3071,7 +3071,7 @@ function shareMainAndCards(){
 function openSharePanel(){document.getElementById('share-sheet')?.classList.add('open')}
 function closeSharePanel(){document.getElementById('share-sheet')?.classList.remove('open')}
 function copyForWeChat(){
-  const text=`世界杯赛程：\nhttps://song-studio.github.io/2026-FIFA-World-Cup/\n\n球迷卡牌赛：\nhttps://song-studio.github.io/2026-FIFA-World-Cup/fan-cards.html`;
+  const text=`世界杯赛程：\nhttps://xmoon.si/2026-FIFA-World-Cup/\n\n球迷卡牌赛：\nhttps://xmoon.si/2026-FIFA-World-Cup/fan-cards`;
   copyText(text,"✅ 已复制");
   closeSharePanel();
 }
@@ -3084,7 +3084,7 @@ function openWeChatApp(){
 function shareFavSchedule(){
   const teams=favs.map(n=>{const td=TEAMS[n];return lang==='en'&&td?td.en:n;}).join(', ');
   const text=`⭐ ${lang==='en'?'My 2026 World Cup picks':'我的2026世界杯收藏'}: ${teams}
-https://song-studio.github.io/2026-FIFA-World-Cup/`;
+https://xmoon.si/2026-FIFA-World-Cup/`;
   copyText(text,'✅ Copied');
 }
 function reminderICS(l,i){
@@ -3107,7 +3107,7 @@ function shareMatch(l,i){
 ${teamN(m.h)} VS ${teamN(m.a)}
 📅 ${m.de} · ${m.t==='待确认'?'TBC':'BJT '+m.t}${edt?' / '+edt:''}
 🏟️ ${m.v} · ${m.ce}
-https://song-studio.github.io/2026-FIFA-World-Cup/`;
+https://xmoon.si/2026-FIFA-World-Cup/`;
   copyText(text,'✅ Copied');
 }
 function copyMatchText(l,i){
