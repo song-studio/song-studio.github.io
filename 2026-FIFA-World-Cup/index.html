@@ -677,7 +677,7 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--border);fo
       <p class="hero-intro" id="h-intro">2026 世界杯已经收官：西班牙冠军、阿根廷亚军、英格兰季军。这里保留完整赛程、比分、淘汰赛树和球迷卡牌纪念册。</p>
       <div class="hero-action-row">
         <button class="hero-cta" onclick="openSharePanel()" id="h-share">分享首页和卡牌赛</button>
-        <a class="fan-card-hero-btn" href="fan-cards.html" aria-label="进入2026世界杯球迷卡牌赛"><i></i><span class="fan-card-hero-text">进入世界杯球迷卡牌赛</span></a>
+        <a class="fan-card-hero-btn" href="fan-cards" aria-label="进入2026世界杯球迷卡牌赛"><i></i><span class="fan-card-hero-text">进入世界杯球迷卡牌赛</span></a>
         <button class="hero-cta" id="h-cta" onclick="scrollToMain()"></button>
       </div>
     </div>
@@ -2235,7 +2235,7 @@ function renderKOEntry(){
       </div>
     </div>
     <div class="ko-stage-board">${stageBoard}</div>
-    <div class="ko-live-actions"><button class="ko-live-btn" type="button" onclick="goPage('knockout')">${lang==='en'?'Open bracket':'查看淘汰赛树'}</button><a class="ko-live-btn secondary" href="${focusIsComplete?'fan-cards.html#collection':'fan-cards.html#battle'}">${focusIsComplete?(lang==='en'?'Complete card archive':'完整卡牌纪念册'):(lang==='en'?'Fan card prediction':'卡牌赛预测入口')}</a><a class="ko-live-btn secondary" href="#fan-stand">${lang==='en'?'Fan stand messages':'去球迷看台留言'}</a></div>
+    <div class="ko-live-actions"><button class="ko-live-btn" type="button" onclick="goPage('knockout')">${lang==='en'?'Open bracket':'查看淘汰赛树'}</button><a class="ko-live-btn secondary" href="${focusIsComplete?'fan-cards#collection':'fan-cards#battle'}">${focusIsComplete?(lang==='en'?'Complete card archive':'完整卡牌纪念册'):(lang==='en'?'Fan card prediction':'卡牌赛预测入口')}</a><a class="ko-live-btn secondary" href="#fan-stand">${lang==='en'?'Fan stand messages':'去球迷看台留言'}</a></div>
   </section>`;
 }
 
