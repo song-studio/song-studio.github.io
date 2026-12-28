@@ -67,6 +67,22 @@ body::before{
   padding:6px 14px;transition:all .15s;letter-spacing:.02em;
 }
 .masthead .nav a:hover{color:var(--fg)}
+.masthead .nav .studio-link{display:inline-flex;align-items:center;gap:4px;padding:8px 12px;min-height:34px;color:var(--fg);border:1px solid var(--line);border-radius:999px;font-size:11px;font-weight:600;letter-spacing:0}
+.masthead .nav{align-items:center}
+.project.xmoon .subname{white-space:nowrap}
+.project.xmoon .proj-desc{font-size:12px;line-height:1.65;color:#585956;margin-top:7px}
+.project.xmoon .proj-meta span{font-size:10px;color:#636760}
+@media(max-width:510px){
+ .project.xmoon .subname{display:block;margin-top:4px;font-size:14px;letter-spacing:.04em}
+ .project.xmoon .join{display:none}
+}
+.masthead .nav .studio-link:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:640px){
+  .masthead{flex-wrap:wrap;gap:15px}
+  .masthead .nav{padding:0;flex-wrap:wrap;align-items:center;gap:7px 1px}
+  .masthead .nav a{display:inline-block;font-size:10px;padding:7px 6px}
+  .masthead .nav .studio-link{padding:6px 10px}
+}
 
 /* ── Hero ── */
 .hero{padding:80px 0 48px}
@@ -242,6 +258,7 @@ body::before{
 <header class="masthead reveal">
   <a href="/" class="logo">song<span class="logo-dot"></span>studio</a>
   <ul class="nav">
+    <li><a class="studio-link" href="studio/" aria-label="XMOON Studio 空间设计工作台">XMOON ↗</a></li>
     <li><a href="weather-pro.html">weather</a></li>
     <li><a href="route-pro.html">route</a></li>
     <li><a href="2026-FIFA-World-Cup/">worldcup</a></li>
@@ -252,8 +269,8 @@ body::before{
 <section class="hero reveal">
   <p class="overline">STUDIO · TOOLS · CRAFT</p>
   <h1><span class="sm">工具箱</span><span class="hl"> &amp; </span><span class="sm">创意空间</span>。<br>一个什么都装得下的地方。</h1>
-  <p class="lead">气象查询、路线规划、世界杯数据，以及更多正在生长的工具和项目。随时有新东西冒出来。</p>
-  <p class="status"><i class="fa-solid fa-circle"></i> 4 个项目活跃 · 2026</p>
+  <p class="lead">空间设计、气象查询、路线规划、世界杯数据和赛车游戏。</p>
+  <p class="status"><i class="fa-solid fa-circle"></i> 5 个项目活跃 · 2026</p>
   <p class="status" style="margin-top:10px"><i class="fa-solid fa-shield-halved"></i> 路线与气象数据持续校验中（QA Gate + 链接探活）</p>
 </section>
 
@@ -312,6 +329,20 @@ body::before{
         <span>route</span>
         <span>amap</span>
         <span>gpx</span>
+      </div>
+    </div>
+    <span class="proj-arrow">↗</span>
+  </a>
+
+  <a class="project tilt-r xmoon" href="studio/">
+    <span class="proj-num">05</span>
+    <div class="proj-body">
+      <div class="proj-title">XMOON Studio<span class="join"> · </span><span class="subname">空间设计工作台</span></div>
+      <p class="proj-desc">从住宅和商业空间到公园与街角改造。画平面、比较方案，导出图纸、清单与方案书。免费试用，项目保存在当前浏览器。</p>
+      <div class="proj-meta">
+        <span>design</span>
+        <span>landscape</span>
+        <span>pwa</span>
       </div>
     </div>
     <span class="proj-arrow">↗</span>

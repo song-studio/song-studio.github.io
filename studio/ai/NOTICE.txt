@@ -1,0 +1,22 @@
+XMOON Studio 可选网页模型与使用条款
+
+随包权重仅供选择相应模型的用户。公开源码和静态发行包不包含这些模型权重。每个模型受各自许可约束，XMOON 的软件许可不会替代模型许可。完整离线版仅对原文件分片和 Base64 封装，未修改参数。每个权重的来源版本、文件字节数和分片 SHA-256 见源码中的 qwen.json 和 vision-manifest.json。
+
+1. 文本。Qwen Team，Qwen3-0.6B。Unsloth 的 Q4_K_M GGUF 量化。Apache 2.0。
+https://huggingface.co/unsloth/Qwen3-0.6B-GGUF
+https://huggingface.co/Qwen/Qwen3-0.6B
+
+2. 生图与参考图推演。使用本组件及分发相应模型均须遵守并受附带 OpenRAIL-Plus.txt 与 OpenRAIL-M.txt 中第 5 段及附件 A 规定的全部使用限制约束。这些限制构成本组件使用及分发条款的一部分，向下游提供模型或服务时应让使用者知悉并承接相应限制。不得将本组件用于违法、侵犯隐私、伤害、歧视或许可附件列出的其他受限用途。仅上传拥有使用权的资料，概念图需经专业核实。
+IDKiro SDXS-512-DreamShaper，源自 DreamShaper 8 与 Stable Diffusion v1.5。creador 的 512 像素 ONNX 转换版。使用与分发请保留原作者、许可、使用限制与变化说明。
+https://huggingface.co/creador/sdxs-512-dreamshaper-onnx
+https://huggingface.co/IDKiro/sdxs-512-dreamshaper
+https://huggingface.co/spaces/CompVis/stable-diffusion-license
+
+3. 参考图编码与快速解码。TAESD © 2023 Ollin Boer Bohan，MIT。参考图编码器由 ai-inspire 提供 ONNX 转换。快速解码器来自上述 SDXS 转换。
+https://github.com/madebyollin/taesd
+https://huggingface.co/ai-inspire/latentmux-taesd-onnx
+
+4. 照片局部清除与纹理补全。LaMa，Su­vorov et al.，SAIC，Carve 的 FP32 ONNX 转换，Apache 2.0。
+https://github.com/advimman/lama
+https://huggingface.co/Carve/LaMa-ONNX
+

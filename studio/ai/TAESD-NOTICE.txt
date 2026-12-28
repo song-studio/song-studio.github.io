@@ -1,0 +1,6 @@
+TAESD (Tiny AutoEncoder for Stable Diffusion & related diffusion VAEs)
+Upstream repository: https://github.com/madebyollin/taesd (MIT License, Copyright (c) 2023 Ollin Boer Bohan)
+
+Exported ONNX variants (`tools/taesd/export_onnx.py`):
+- taesd, taesdxl, taesd3, taef1, taef2, taesana, taeqi2_1, taeqi2_1_tinier
+Each variant contains `encoder_{fp32,int8}.onnx` and `decoder_{fp32,int8}.onnx`.
