@@ -2470,3 +2470,7 @@ THE SOFTWARE.
 --------------------------------------------
 
 Map data, if the user actively requests it: EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017). Regional crop and annotation by XMOON Studio. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . No source satellite tiles are bundled.
+
+--------------------------------------------
+
+XMOON Studio corner study: s12 and s14 were rendered in the application from a synthetic project. s13 is an external example made using OpenAI image generation with s12 as input. Its context, weather, masonry and plants are illustrative. These three images contain no site photographs. The public application does not call the service that created s13.

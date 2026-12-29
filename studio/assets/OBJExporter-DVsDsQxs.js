@@ -1,4 +1,4 @@
-import{V as B,k as C,a as L,U as S,X as k,w as N}from"./mesh-CFCw2wJ-.js";import"./index-CbfI_Ozm.js";class E{parse(j){let r="",a=0,v=0,A=0;const n=new B,b=new C,d=new B,M=new L,y=[];function w(e){let m=0,x=0,l=0;const f=e.geometry,t=new S,i=f.getAttribute("position"),u=f.getAttribute("normal"),p=f.getAttribute("uv"),V=f.getIndex();if(r+="o "+e.name+`
+import{V as j,d as C,a as L,a6 as S,a7 as N,j as k}from"./mesh-CP_t6SH8.js";import"./index-CzHE5nua.js";class G{parse(B){let r="",a=0,v=0,A=0;const n=new j,b=new C,d=new j,M=new L,y=[];function w(e){let m=0,x=0,l=0;const f=e.geometry,t=new S,i=f.getAttribute("position"),u=f.getAttribute("normal"),p=f.getAttribute("uv"),V=f.getIndex();if(r+="o "+e.name+`
 `,e.material&&e.material.name&&(r+="usemtl "+e.material.name+`
 `),i!==void 0)for(let o=0,s=i.count;o<s;o++,m++)n.fromBufferAttribute(i,o),n.applyMatrix4(e.matrixWorld),r+="v "+n.x+" "+n.y+" "+n.z+`
 `;if(p!==void 0)for(let o=0,s=p.count;o<s;o++,l++)M.fromBufferAttribute(p,o),r+="vt "+M.x+" "+M.y+`
@@ -10,6 +10,6 @@ import{V as B,k as C,a as L,U as S,X as k,w as N}from"./mesh-CFCw2wJ-.js";import
 `;if(l==="Line"){r+="l ";for(let t=1,i=f.count;t<=i;t++)r+=a+t+" ";r+=`
 `}if(l==="LineSegments")for(let t=1,i=t+1,u=f.count;t<u;t+=2,i=t+1)r+="l "+(a+t)+" "+(a+i)+`
 `;a+=m}function W(e){let m=0;const x=e.geometry,l=x.getAttribute("position"),f=x.getAttribute("color");if(r+="o "+e.name+`
-`,l!==void 0){for(let t=0,i=l.count;t<i;t++,m++)n.fromBufferAttribute(l,t),n.applyMatrix4(e.matrixWorld),r+="v "+n.x+" "+n.y+" "+n.z,f!==void 0&&(b.fromBufferAttribute(f,t),k.workingToColorSpace(b,N),r+=" "+b.r+" "+b.g+" "+b.b),r+=`
+`,l!==void 0){for(let t=0,i=l.count;t<i;t++,m++)n.fromBufferAttribute(l,t),n.applyMatrix4(e.matrixWorld),r+="v "+n.x+" "+n.y+" "+n.z,f!==void 0&&(b.fromBufferAttribute(f,t),N.workingToColorSpace(b,k),r+=" "+b.r+" "+b.g+" "+b.b),r+=`
 `;r+="p ";for(let t=1,i=l.count;t<=i;t++)r+=a+t+" ";r+=`
-`}a+=m}return j.traverse(function(e){e.isMesh===!0&&w(e),e.isLine===!0&&z(e),e.isPoints===!0&&W(e)}),r}}export{E as OBJExporter};
+`}a+=m}return B.traverse(function(e){e.isMesh===!0&&w(e),e.isLine===!0&&z(e),e.isPoints===!0&&W(e)}),r}}export{G as OBJExporter};
