@@ -1,4 +1,4 @@
-import{V as j,d as C,a as L,a6 as S,a7 as N,j as k}from"./mesh-B5cCYsTq.js";import"./index-BkMmZ6Li.js";class G{parse(B){let r="",a=0,v=0,A=0;const n=new j,b=new C,d=new j,M=new L,y=[];function w(e){let m=0,x=0,l=0;const f=e.geometry,t=new S,i=f.getAttribute("position"),u=f.getAttribute("normal"),p=f.getAttribute("uv"),V=f.getIndex();if(r+="o "+e.name+`
+import{V as j,d as C,a as L,a6 as S,a7 as N,j as k}from"./mesh-DSM0Kwdh.js";import"./index-igkhrUUm.js";class G{parse(B){let r="",a=0,v=0,A=0;const n=new j,b=new C,d=new j,M=new L,y=[];function w(e){let m=0,x=0,l=0;const f=e.geometry,t=new S,i=f.getAttribute("position"),u=f.getAttribute("normal"),p=f.getAttribute("uv"),V=f.getIndex();if(r+="o "+e.name+`
 `,e.material&&e.material.name&&(r+="usemtl "+e.material.name+`
 `),i!==void 0)for(let o=0,s=i.count;o<s;o++,m++)n.fromBufferAttribute(i,o),n.applyMatrix4(e.matrixWorld),r+="v "+n.x+" "+n.y+" "+n.z+`
 `;if(p!==void 0)for(let o=0,s=p.count;o<s;o++,l++)M.fromBufferAttribute(p,o),r+="vt "+M.x+" "+M.y+`
