@@ -43,12 +43,16 @@ footer{border-top:var(--line);font-size:14px;padding:24px 1.1vw 40px;color:#615c
 <div><a class="action primary" data-os="Mac" href="https://github.com/song-studio/song-studio.github.io/releases/download/studio-desktop-v1.1/XMOON-Mac-ARM64.dmg" aria-describedby="mac"><svg aria-hidden="true"><use href="#dl"/></svg>下载 Mac 版</a><small id="mac">Apple 芯片 · 58 MB</small></div>
 <div><a class="action" data-os="Windows" href="https://github.com/song-studio/song-studio.github.io/releases/download/studio-desktop-v1.1/XMOON-Windows-x64.exe" aria-describedby="win"><svg aria-hidden="true"><use href="#dl"/></svg>下载 Windows 版</a><small id="win">x64 · 33 MB</small></div>
 </div>
+<p style="font-size:15px;line-height:1.65;margin:18px auto 0;color:#635342;max-width:40em">Mac 测试版尚未通过 Apple 公证，下载后可能无法打开。<a style="text-decoration:underline;text-underline-offset:3px" href="#mac-help">查看说明</a></p>
 <details id="more"><summary>其他版本<svg aria-hidden="true"><use href="#angle"/></svg></summary>
 <div class="other"><a data-os="Mac" href="https://github.com/song-studio/song-studio.github.io/releases/download/studio-desktop-v1.1/XMOON-Mac-x64.dmg">Mac Intel · 60 MB</a><a data-os="Windows" href="https://github.com/song-studio/song-studio.github.io/releases/download/studio-desktop-v1.1/XMOON-Windows-ARM64.exe">Windows ARM64 · 30 MB</a></div>
 <small>Mac 在“关于本机”查看芯片，M 系列选 Apple 芯片。Windows 在“设置 → 系统 → 系统信息”查看系统类型。</small></details>
 <div role="status" id="notice"></div>
 </section>
 <figure><div class="pair"><img src="s16.webp" alt="住宅客厅白模"><img src="s18.webp" alt="同一客厅的暖木色设计意向"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></i><input type="range" aria-label="拖动对比白模与效果示例" min="0" max="100" value="36"></div><figcaption><span>白模</span><span>预制效果示例</span></figcaption></figure>
+<details class="help" id="mac-help"><summary><svg aria-hidden="true"><use href="#angle"/></svg>Mac 提示“Apple 无法验证”怎么办？</summary>
+<p>当前安装包没有 Developer ID 发布签名和 Apple 公证。若系统拦截，请点“完成”并推出安装镜像。重复下载或移到“应用程序”不能补上签名。请勿关闭系统安全保护。</p>
+<p>如果已有可用的本机版，可以继续使用。新用户建议等待公证版。下载文件的校验值只能确认文件一致，不能代替 Apple 安全验证。<a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a></p></details>
 <details class="help" id="install"><summary><svg aria-hidden="true"><use href="#angle"/></svg>安装帮助</summary>
 <h3>Mac · macOS 13.5 或更新版本</h3><ol><li>在“下载”中双击打开 .dmg。把 XMOON Studio 拖到 Applications（应用程序）文件夹。</li><li>在“应用程序”里双击 XMOON Studio。浏览器会打开本机工作台。点 Dock 中的图标可再次打开，结束时从程序菜单退出。</li></ol>
 <h3>Windows · 64 位系统</h3><ol><li>双击下载的 .exe。点“下一步”，保留默认目录或点“浏览”选择新文件夹，例如 D:\XMOON Studio。</li><li>点“安装”，完成后打开工作台。下次双击桌面快捷方式。使用时保持启动窗口开启，结束时按 Ctrl+C。</li></ol>
@@ -71,7 +75,7 @@ slider.oninput=()=>$('.pair').style.setProperty('--split',slider.value+'%')
 const help=()=>{
  let id=location.hash.slice(1)
  if(['help','weights'].includes(id))id='faq'
- if(!['install','faq','manual','old','more'].includes(id))return
+ if(!['install','faq','manual','old','more','mac-help'].includes(id))return
  let box=document.getElementById(id);box.open=true;box.scrollIntoView()
 }
 addEventListener('hashchange',help)
@@ -81,6 +85,7 @@ if(/Android|iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='M
 document.querySelectorAll('[data-os]').forEach(a=>a.addEventListener('click',()=>{
  $('#notice').textContent=a.dataset.os==='Mac'?'下载后，打开 .dmg，把 XMOON Studio 拖到“应用程序”，再双击启动。':'下载后，双击 .exe，点“浏览”选择安装位置，再点“安装”。下次从桌面打开。'
  $('#install').open=true
+ if(a.dataset.os==='Mac')$('#mac-help').open=true
 }))
 const area=$('#projects'),msg=$('#projects span')
 $('#projects button').onclick=async function(){
